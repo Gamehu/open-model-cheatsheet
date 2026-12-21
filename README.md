@@ -1,6 +1,6 @@
 # Open Model Cheatsheet
 
-> Version v1.86 · Data as of 2026-12-20 · Covers 267 models with verifiable sources
+> Version v1.87 · Data as of 2026-12-21 · Covers 268 models with verifiable sources
 
 A daily-updated, evidence-annotated selection guide for **open-weight models** — what each model is good at, how it scores, how big it is, and whether you can run it locally.
 
@@ -22,7 +22,7 @@ Every performance number is tagged with its provenance:
 - **(third-party)** — independent benchmarks or media (Artificial Analysis, LMArena, etc.).
 - **unverified** — conflicting or unconfirmed information. Verify before citing.
 
-Scope note: this covers 267 representative models/versions with verifiable sources — not an exhaustive catalog of every model on earth. Models are added and corrected on a rolling basis.
+Scope note: this covers 268 representative models/versions with verifiable sources — not an exhaustive catalog of every model on earth. Models are added and corrected on a rolling basis.
 
 ## Update cadence
 
@@ -34,4 +34,4 @@ The cheatsheet text is published under **CC BY 4.0** — share and adapt freely 
 
 ---
 
-*Maintained daily. Last sync: 2026-12-20.*
+*Maintained daily. Last sync: 2026-12-21.*
