@@ -1,6 +1,6 @@
 # Open Model Cheatsheet
 
-> Version v1.95 · Data as of 2026-12-29 · Covers 309 models with verifiable sources
+> Version v1.96 · Data as of 2026-12-30 · Covers 313 models with verifiable sources
 
 A daily-updated, evidence-annotated selection guide for **open-weight models** — what each model is good at, how it scores, how big it is, and whether you can run it locally.
 
